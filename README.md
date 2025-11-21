@@ -220,10 +220,10 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## 👥 Author
 
-**DANIEL MAINA MUTAHI**
-- Email: danielmainuu@gmil.com
-- LinkedIn: https://ww5952ba298w.linkedin.com/in/daniel-mutahi-
-- GitHub: (https://github.com/mainuucoder)
+**JOSEPH KIOKO MUTINDA**
+- Email: kiokomut2@gmil.com
+
+- GitHub: (https://github.com/Kioko-mut2)
 
 ---
 
